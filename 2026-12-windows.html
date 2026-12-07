@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<script type="module">
+		import {loadGA, acceptCookies, declineCookies} from "/dist/KxuTUM8d2Q.js";
+		window.addEventListener('DOMContentLoaded', () => {
+			const consent = localStorage.getItem('ga-consent');
+			if (consent === 'true') loadGA();
+				else if (consent === null) document.getElementById('cookie-banner').style.display = 'block';
+		});
+		window.acceptCookies = acceptCookies;
+		window.declineCookies = declineCookies;
+		</script>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Windows Is a Joke at This Point</title>
+		<meta name="description" content="Mapping Windows use cases and coming up empty">
+		<link rel="alternate" href="feed/feed.xml" type="application/atom+xml" title="The Real Changes">
+		<meta name="generator" content="Eleventy v3.1.6">
+		<link rel="icon" type="image/x-icon" href="img/trc.ico">
+		<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700" rel="stylesheet" type="text/css">
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+		<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+		<script src="https://kit.fontawesome.com/ee60bac4ec.js" crossorigin="anonymous"></script>
+		<script src="/pagefind/pagefind-ui.js"></script>
+		<link rel="stylesheet" href="/dist/K_oz6xhRcG.css">
+		<script defer="" type="module" src="/dist/KxuTUM8d2Q.js"></script>
+	</head>
+	<body>
+		<div id="cookie-banner">
+			This site uses cookies to analyze traffic. Do you accept?
+			<button onclick="acceptCookies()">Accept</button>
+			<button onclick="declineCookies()">Decline</button>
+		</div>
+		<header class="container">
+			<div id="search"></div>
+			<nav>
+				<ul>
+					<li><a href="/"><img loading="lazy" decoding="async" src="/img/Aq0CVtfyfu-100.png" alt="TRC" width="100" height="100"></a> <strong><a href="/">The Real Changes</a></strong></li>
+				</ul>
+				<ul class="nav-custom">
+					<li><a href="/">Home</a></li>
+					<li><a href="/blog/">Archive</a></li>
+					<li><a href="/tags/">Tags</a></li>
+					<li>| </li>
+					<li><a href="https://www.linkedin.com/in/konstantinovchinnikov/"><i class="fa-brands fa-linkedin"></i></a></li>
+					<li><a href="https://github.com/ikostas/"><i class="fa-brands fa-github"></i></a></li>
+					<li><a href="https://www.youtube.com/@TRC-t6p"><i class="fa-brands fa-youtube"></i></a></li>
+					<li><a href="https://twitter.com/Konstan21511383"><i class="fa-brands fa-x-twitter"></i></a></li>
+					<li><a href="/feed/feed.xml"><i class="fa-solid fa-square-rss"></i></a></li>
+					<li>| </li>
+					<li><a href="#" color="black" id="theme_switcher"></a></li>
+				</ul>
+			</nav>
+		</header>
+		<main class="container">
+			<heading-anchors>
+				<div data-pagefind-body="">
+<h1 id="windows-is-a-joke-at-this-point">Windows Is a Joke at This Point</h1>
+<ul class="post-metadata">
+	<li class="post-metadata-li"><time datetime="2026-12-07">07 December 2026</time></li>
+	<li class="post-tag"><a href="/tags/linux/" class="post-tag">#linux</a></li>
+</ul>
+<h2 id="intro">Intro</h2>
+<p>The percentage of Linux Steam users fluctuates around 4%, but I already see Windows as a dead body. Don't get me wrong: although I'm obviously biased towards Linux, I've got a lot of stuff done on Windows. I have exactly two points:</p></div>
+<ul>
+<li>UX (meaning user experience) has become horrible, even for typical Windows usage scenarios.</li>
+<li>Usage scenarios have changed, and the new, more relevant ways of using PCs in general are more favourable to Linux.</li>
+</ul>
+<p>Let's start with the good old usage scenarios: B2B (also known as &quot;working&quot;, but I specifically mean using B2B-oriented tools and systems) and gaming. And I dare to say that three new scenarios have emerged:</p>
+<ul>
+<li>Tinkering, which used to be covered by Raspberry Pi until it became really expensive.</li>
+<li>Trying out products that technically run better in a Docker environment.</li>
+<li>LLMs and the interfaces/tools built around them, like Open WebUI or n8n.</li>
+</ul>
+<p>But let's start from the beginning. What is Windows? It's actually a tech stack built around a very specific operating system. Is it still relevant?</p>
+<h2 id="tech-stack">Tech stack</h2>
+<p>The tech stack was deliberately designed to be incompatible with everything else, including inventing a completely different philosophy of doing things and tying users to Microsoft products, services and subscriptions. This idea was flawed from the beginning, but it worked for some time because there were few alternatives for getting things done. Now Microsoft's services and products are so far behind that it just doesn't make sense to stick with them. Some examples include PowerShell, domains and .NET.</p>
+<p>Domains are just a meme: every time I hear this word, it's in the context of &quot;we can't do that because we have domains&quot;. Dude, is it a disease or what? I thought it was a feature introduced to help us get more stuff done, not less.</p>
+<p>PowerShell and .NET have such obvious, better-suited Linux or cross-platform alternatives that I think you should ask yourself: should I really invest my time in learning these technologies? Of course, for some time, you'll still be able to earn a living with Microsoft certifications, but the uselessness of the technology itself is just absurd at this point.</p>
+<h2 id="ux">UX</h2>
+<p>My point regarding UX is the following: if something is your main use case, you should probably get it right. What's the number one work-related use case for Windows? It's probably Teams, and its UX sucks: it's slow and bloated. The same machine can run a small LLM inside WSL using half the resources. I understand that Teams includes a lot of functionality, but it doesn't have to be this bad. And you know what? It used to be even worse. They've already rewritten it. I don't know, maybe it's because they put Edge inside every modern application and the apps start to suck because of it.</p>
+<p>And then there's the stubbornness of the setup. I set Chrome as my default for PDFs and everything web-related, but Windows will still open PDFs in Acrobat and web links in Edge. I get ads in my work setup, with no way to disable them. Oh, and I also have no way to switch between windows normally with Alt-Tab because someone played with the policy and disabled it. Seriously, why should someone else decide how I'm allowed to switch between windows?</p>
+<p>There's literally nothing left in the UX space for Windows but a rant.</p>
+<h2 id="docker">Docker</h2>
+<p>Docker is straightforward: the official approach is to install Docker Desktop, use WSL integration and launch your Docker containers inside WSL. And, by the way, copy all your data into WSL because the Windows native filesystem is so much slower. It's like the &quot;Windows sucks&quot; manual is already there, officially published. You just have to read it.</p>
+<p>I see more and more products being distributed as Docker containers, not fewer. And for those who don't want to break their old habits, there used to be a &quot;second computer&quot; option, whether it was an old desktop or a Raspberry Pi. But this approach is becoming more and more expensive, especially the memory part of it. You need to move forward, so all you're left with is reading the manuals and taking the risks.</p>
+<h2 id="gaming-and-llms">Gaming and LLMs</h2>
+<p>Gaming and tinkering with local LLMs are kind of similar because they both use a graphics card. Oh, and gamers want to stream their gaming sessions, and they do it using OBS, which also works on Linux. Then gamers discover that Linux uses their hardware more efficiently. And then software companies discover that they could get more customers by supporting Linux users. The instability of Windows and the cost of hardware make Bazzite or SteamOS an obvious choice, although technically you can use any distribution you want.</p>
+<p>A console can cost half as much as a decent PC because the hardware is unified and optimized. But guess what? You can't use it for anything other than gaming. It's not about the cost; it's about the value you get from your investment. Is this something new? No, it's just that prices are much higher now, making the more reasonable choice even more obvious.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>So, what am I talking about? Several intersecting trends, actually:</p>
+<ul>
+<li>Technological advancements and the progress of languages and frameworks like Rust, Go and Node.js.</li>
+<li>Hardware prices, which will hopefully remain high only for a while, but which have exposed some flaws in choosing an operating system that fails to make efficient use of the hardware.</li>
+<li>The emergence of PCs running local LLMs and other services in Docker containers, which Windows can technically handle, but not very well.</li>
+<li>The deteriorating basic UX for Windows users, even in scenarios where Windows should have a native advantage.</li>
+<li>Software moving towards web-based and cross-platform versions.</li>
+</ul>
+<p>In my opinion, Windows is a retro operating system at this point. It's no longer relevant to the modern environment and its challenges.</p>
+<ul class="links-nextprev"><li class="links-nextprev-prev"><i class="fa-solid fa-arrow-left"></i> Previous<br> <a href="/2026-12-parenting.html">Big in Japan</a></li>
+</ul>
+
+			</heading-anchors>
+		</main>
+		<footer>
+			<p>Built with <a href="https://www.11ty.dev/">Eleventy v3.1.6</a>, <a href="https://pagefind.app/">Pagefind</a>, <a href="https://picocss.com/">PicoCSS</a> and <a href="https://fontawesome.com/">Font Awesome</a></p>
+		</footer>
+		<!-- This page `/2026-12-windows.html` was built on 2026-12-07T15:15:34.591Z -->
+	</body></html>

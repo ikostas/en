@@ -5,11 +5,82 @@
   <subtitle>A blog about life &amp; tech</subtitle>
   <link href="https://en.kovchinnikov.info/feed/feed.xml" rel="self" />
   <link href="https://en.kovchinnikov.info/" />
-  <updated>2026-11-24T19:50:00Z</updated>
+  <updated>2026-12-07T14:40:00Z</updated>
   <id>https://en.kovchinnikov.info/</id>
   <author>
     <name>Konstantin Ovchinnikov</name>
   </author>
+  <entry>
+    <title>Windows Is a Joke at This Point</title>
+    <link href="https://en.kovchinnikov.info/2026-12-windows.html" />
+    <updated>2026-12-07T14:40:00Z</updated>
+    <id>https://en.kovchinnikov.info/2026-12-windows.html</id>
+    <content type="html">&lt;h2 id=&quot;intro&quot;&gt;Intro&lt;/h2&gt;
+&lt;p&gt;The percentage of Linux Steam users fluctuates around 4%, but I already see Windows as a dead body. Don&#39;t get me wrong: although I&#39;m obviously biased towards Linux, I&#39;ve got a lot of stuff done on Windows. I have exactly two points:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;UX (meaning user experience) has become horrible, even for typical Windows usage scenarios.&lt;/li&gt;
+&lt;li&gt;Usage scenarios have changed, and the new, more relevant ways of using PCs in general are more favourable to Linux.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Let&#39;s start with the good old usage scenarios: B2B (also known as &amp;quot;working&amp;quot;, but I specifically mean using B2B-oriented tools and systems) and gaming. And I dare to say that three new scenarios have emerged:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tinkering, which used to be covered by Raspberry Pi until it became really expensive.&lt;/li&gt;
+&lt;li&gt;Trying out products that technically run better in a Docker environment.&lt;/li&gt;
+&lt;li&gt;LLMs and the interfaces/tools built around them, like Open WebUI or n8n.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;But let&#39;s start from the beginning. What is Windows? It&#39;s actually a tech stack built around a very specific operating system. Is it still relevant?&lt;/p&gt;
+&lt;h2 id=&quot;tech-stack&quot;&gt;Tech stack&lt;/h2&gt;
+&lt;p&gt;The tech stack was deliberately designed to be incompatible with everything else, including inventing a completely different philosophy of doing things and tying users to Microsoft products, services and subscriptions. This idea was flawed from the beginning, but it worked for some time because there were few alternatives for getting things done. Now Microsoft&#39;s services and products are so far behind that it just doesn&#39;t make sense to stick with them. Some examples include PowerShell, domains and .NET.&lt;/p&gt;
+&lt;p&gt;Domains are just a meme: every time I hear this word, it&#39;s in the context of &amp;quot;we can&#39;t do that because we have domains&amp;quot;. Dude, is it a disease or what? I thought it was a feature introduced to help us get more stuff done, not less.&lt;/p&gt;
+&lt;p&gt;PowerShell and .NET have such obvious, better-suited Linux or cross-platform alternatives that I think you should ask yourself: should I really invest my time in learning these technologies? Of course, for some time, you&#39;ll still be able to earn a living with Microsoft certifications, but the uselessness of the technology itself is just absurd at this point.&lt;/p&gt;
+&lt;h2 id=&quot;ux&quot;&gt;UX&lt;/h2&gt;
+&lt;p&gt;My point regarding UX is the following: if something is your main use case, you should probably get it right. What&#39;s the number one work-related use case for Windows? It&#39;s probably Teams, and its UX sucks: it&#39;s slow and bloated. The same machine can run a small LLM inside WSL using half the resources. I understand that Teams includes a lot of functionality, but it doesn&#39;t have to be this bad. And you know what? It used to be even worse. They&#39;ve already rewritten it. I don&#39;t know, maybe it&#39;s because they put Edge inside every modern application and the apps start to suck because of it.&lt;/p&gt;
+&lt;p&gt;And then there&#39;s the stubbornness of the setup. I set Chrome as my default for PDFs and everything web-related, but Windows will still open PDFs in Acrobat and web links in Edge. I get ads in my work setup, with no way to disable them. Oh, and I also have no way to switch between windows normally with Alt-Tab because someone played with the policy and disabled it. Seriously, why should someone else decide how I&#39;m allowed to switch between windows?&lt;/p&gt;
+&lt;p&gt;There&#39;s literally nothing left in the UX space for Windows but a rant.&lt;/p&gt;
+&lt;h2 id=&quot;docker&quot;&gt;Docker&lt;/h2&gt;
+&lt;p&gt;Docker is straightforward: the official approach is to install Docker Desktop, use WSL integration and launch your Docker containers inside WSL. And, by the way, copy all your data into WSL because the Windows native filesystem is so much slower. It&#39;s like the &amp;quot;Windows sucks&amp;quot; manual is already there, officially published. You just have to read it.&lt;/p&gt;
+&lt;p&gt;I see more and more products being distributed as Docker containers, not fewer. And for those who don&#39;t want to break their old habits, there used to be a &amp;quot;second computer&amp;quot; option, whether it was an old desktop or a Raspberry Pi. But this approach is becoming more and more expensive, especially the memory part of it. You need to move forward, so all you&#39;re left with is reading the manuals and taking the risks.&lt;/p&gt;
+&lt;h2 id=&quot;gaming-and-llms&quot;&gt;Gaming and LLMs&lt;/h2&gt;
+&lt;p&gt;Gaming and tinkering with local LLMs are kind of similar because they both use a graphics card. Oh, and gamers want to stream their gaming sessions, and they do it using OBS, which also works on Linux. Then gamers discover that Linux uses their hardware more efficiently. And then software companies discover that they could get more customers by supporting Linux users. The instability of Windows and the cost of hardware make Bazzite or SteamOS an obvious choice, although technically you can use any distribution you want.&lt;/p&gt;
+&lt;p&gt;A console can cost half as much as a decent PC because the hardware is unified and optimized. But guess what? You can&#39;t use it for anything other than gaming. It&#39;s not about the cost; it&#39;s about the value you get from your investment. Is this something new? No, it&#39;s just that prices are much higher now, making the more reasonable choice even more obvious.&lt;/p&gt;
+&lt;h2 id=&quot;conclusion&quot;&gt;Conclusion&lt;/h2&gt;
+&lt;p&gt;So, what am I talking about? Several intersecting trends, actually:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Technological advancements and the progress of languages and frameworks like Rust, Go and Node.js.&lt;/li&gt;
+&lt;li&gt;Hardware prices, which will hopefully remain high only for a while, but which have exposed some flaws in choosing an operating system that fails to make efficient use of the hardware.&lt;/li&gt;
+&lt;li&gt;The emergence of PCs running local LLMs and other services in Docker containers, which Windows can technically handle, but not very well.&lt;/li&gt;
+&lt;li&gt;The deteriorating basic UX for Windows users, even in scenarios where Windows should have a native advantage.&lt;/li&gt;
+&lt;li&gt;Software moving towards web-based and cross-platform versions.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In my opinion, Windows is a retro operating system at this point. It&#39;s no longer relevant to the modern environment and its challenges.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Big in Japan</title>
+    <link href="https://en.kovchinnikov.info/2026-12-parenting.html" />
+    <updated>2026-12-07T14:00:00Z</updated>
+    <id>https://en.kovchinnikov.info/2026-12-parenting.html</id>
+    <content type="html">&lt;p&gt;I was just listening to one of my favourite bands, Alphaville, and I found out that their songs are a lot deeper than many of us might have thought. They are often incredibly sad and euphoric at the same time. This applies to &amp;quot;Forever Young&amp;quot; (depicting the Cold War atmosphere, where every day could be your last) as well as &amp;quot;Big in Japan&amp;quot;.&lt;/p&gt;
+&lt;p&gt;Just chatting with a chatbot, I learned that &amp;quot;Big in Japan&amp;quot; was inspired by the scene around Berlin&#39;s Bahnhof Zoo station, full of drug addicts, many of whom were involved in prostitution to make a living. The main story is about two people imagining a better, &amp;quot;bigger&amp;quot; life somewhere else, where they are important and can truly love each other, free from addiction. At least now you know what the words &amp;quot;Shall I stay here at the Zoo&amp;quot; are about.&lt;/p&gt;
+&lt;p&gt;And the chatbot went further, telling me about &amp;quot;Wir Kinder vom Bahnhof Zoo&amp;quot;, a book and a film (the original dates back to 1981 and was remade in 2021). It&#39;s about a 12-year-old girl who becomes involved in prostitution and drugs, based on a series of interviews with her that reveal her story. And the story is, sure enough, about the parents: the father is an alcoholic and an abuser, while the mother is too busy with her own affairs. The main character, the girl, is smart and tries to live a double life. There&#39;s a lot more to it than that, but I suppose you could just read the book or watch the film if you&#39;re interested.&lt;/p&gt;
+&lt;p&gt;I just started thinking about how important it is for kids to have parents who are present and involved in their lives and problems, some of which may be too difficult for a child to handle alone. And how easy it is for adults to normalize a situation that children should never have to deal with on their own. There&#39;s simply no substitute for being present and involved, no matter how hard life hits you.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>3 Podcasts on Leadership</title>
+    <link href="https://en.kovchinnikov.info/2026-12-podcasts.html" />
+    <updated>2026-12-07T13:50:00Z</updated>
+    <id>https://en.kovchinnikov.info/2026-12-podcasts.html</id>
+    <content type="html">&lt;p&gt;December is a time to tidy up the house, reflect on what has been going on, and make plans for the coming year. Podcasts are a big part of my life, and I thought my YouTube subscriptions needed some cleaning up and... fresh blood.&lt;/p&gt;
+&lt;p&gt;It just feels like many podcast hosts are exhausted and keep repeating themselves. The guests are often the same, and the authors are busy promoting their new books. Book promotions are still part of podcast content, and the newcomers (at least, new to me) naturally make some of the same mistakes, like talking about themselves too much. But they are hungry and energetic, and they deserve more attention than the well-established big names.&lt;/p&gt;
+&lt;p&gt;So, here&#39;s my selection:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.youtube.com/@tkppodcast&quot;&gt;The Knowledge Project Podcast&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.youtube.com/@MyFirstMillionPod&quot;&gt;My First Million&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.youtube.com/@DavidSenra&quot;&gt;David Senra&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Oh, and a bonus track: it&#39;s not a podcast per se, but a series of interviews by... Walter Isaacson: &lt;a href=&quot;https://www.youtube.com/@TheBuilders_Kscope&quot;&gt;The Builders with Walter Isaacson&lt;/a&gt;.&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>Happy Hacking New Year, 2027 Edition</title>
     <link href="https://en.kovchinnikov.info/2026-11-hhny.html" />
@@ -309,122 +380,6 @@ auth.local.lan {
 &lt;p&gt;The second challenge was bringing beer or washing the uniform for the team. There&#39;s also some more logistics involved if you have a car and want to help someone get to the game in time, and I also learned about the &amp;quot;traditions&amp;quot; (where we meet) the hard way, but look, I didn&#39;t screw up for a long time, and it was kind of revealing to me. Beer is actually the most challenging, because you have to buy it, bring it home and cool it down, and then not forget to bring it to the game. One mistake and the team gets warm beer or no beer, and you see at least 10 disappointed guys, which is really motivating not to do it the next time.&lt;/p&gt;
 &lt;h2 id=&quot;how-it-ended&quot;&gt;How it ended&lt;/h2&gt;
 &lt;p&gt;Oh, I&#39;m not done with playing football, but the season ended. And I&#39;d like to tell you how the last game of the season went. So we had a training session with the guys from the upper league. They all seemed to be former pros, they all ran fast, had good technique, and when they split the team, I played with these guys. So I lost all the balls I got, couldn&#39;t get to the ball because I wasn&#39;t fast enough, couldn&#39;t score a goal – I couldn&#39;t do almost anything, although I gave it my all. But I remember vividly how I played and how I felt in February – like a bag full of shit, and I couldn&#39;t run at all. The improvement in less than a year was huge for me, and I keep smiling when I remember that game. And it was positive overall; everyone was relaxed and just enjoyed the game. There are some social mechanics involved, like calibrating myself, and I&#39;m starting to think, maybe I shouldn&#39;t be that hard on myself. And, playing twice a week and running once a week, I lost some weight effortlessly. That alone was kind of amazing.&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>CNC: Calendar, Notes, Commitment</title>
-    <link href="https://en.kovchinnikov.info/2026-10-cnc.html" />
-    <updated>2026-10-28T21:20:00Z</updated>
-    <id>https://en.kovchinnikov.info/2026-10-cnc.html</id>
-    <content type="html">&lt;h2 id=&quot;notes&quot;&gt;Notes&lt;/h2&gt;
-&lt;p&gt;You actually start with a brainstorming phase, and that&#39;s when it&#39;s important to write down all the ideas: to get them out of your head, not to let them bother you anymore, to free your head for new ideas and to have a place to elaborate on ideas a little bit further. I use Google Keep, because it&#39;s really smart about syncing stuff across the devices, but any note-taking app will fit, as long as you have your phone nearby. Maybe you have a paperback notebook, then it will do too, but it should be effortless to find this note-taking device and to write things down, because some things tend not to come the second time.&lt;/p&gt;
-&lt;p&gt;I prefer to make hierarchical lists, because they allow me to move points up and down (whatever that means), make levels connect meaning, delete them all at once or mark them as completed. All the brainstorming rules apply: no critique, write down any idea that comes along, look at the ideas the next day and so on. That&#39;s how most of my blog posts start, by the way.&lt;/p&gt;
-&lt;h2 id=&quot;calendar&quot;&gt;Calendar&lt;/h2&gt;
-&lt;p&gt;Some things in the notes are action items, but to become such, sometimes they need the time and place, and that&#39;s where a calendar comes in handy. Any calendar will do, as long as it has these features:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;It is synced across the devices, so you have exactly one place to look for your plans.&lt;/li&gt;
-&lt;li&gt;It supports time zones in case you have meetings with people from different time zones.&lt;/li&gt;
-&lt;li&gt;It has notifications; sometimes I need 10 minutes before the event, sometimes 30 minutes and sometimes 1 hour.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;The difference between the notes and the calendar is the decision to spend your time doing something, and it&#39;s called a commitment. So we&#39;ll talk about commitment a little bit.&lt;/p&gt;
-&lt;h2 id=&quot;commitment&quot;&gt;Commitment&lt;/h2&gt;
-&lt;p&gt;Relations come to my mind first when I hear the expression &amp;quot;a lack of commitment&amp;quot;. And yes, one approach to evaluating the importance (of commitment, in this case) is to imagine exactly the same circumstances but without this one thing: what difference do you see? I&#39;m not an expert in relations in any way, maybe some people just meet their ideal ones and get happy, but I&#39;ve seen couples splitting while sharing the same values (which is important), with one of these values being... a lack of commitment. No one can explain what&#39;s happening; it&#39;s not some fight or hardships, people just fail to commit. Of course I speak about romantic relations, but I see the same stuff with friendships or partnerships, especially if it&#39;s some hobby. If you plan something, just ask someone to send an invitation to a calendar or offer to send it yourself. If people look at you like a psycho, there are a few options here:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;You are a psycho, probably not diagnosed yet, just like me.&lt;/li&gt;
-&lt;li&gt;People are not ready to commit to this extent – to the extent of the meeting in the calendar.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;I try to have all the important events in my calendar for some not-so-obvious reasons, other than not forgetting about them:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Not to commit to something else at the same time&lt;/li&gt;
-&lt;li&gt;Not to mess up with the time zones (see the section &amp;quot;Calendar&amp;quot; above)&lt;/li&gt;
-&lt;li&gt;Not to get into discussions about &amp;quot;who said what&amp;quot; after the meeting didn&#39;t happen&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;It&#39;s beyond the scope of this post to discuss how stressful life is and whether we are overcommitted in general (probably we are, on average), but every time I see a person having difficulties committing to something, exactly one question pops out in my mind: am I talking to an adult? I don&#39;t say being an adult is easy, but making commitments, breaking them and feeling the consequences, from my perspective, is what being an adult means. Like you are supposed to take this amount of frustration, which, by the way, as my therapist framed it, contributes to your personal growth. And I feel bad for people failing to commit, because they rob themselves of personal growth – kind of an easy way to live, I get it, but I don&#39;t buy it.&lt;/p&gt;
-&lt;h2 id=&quot;conclusion&quot;&gt;Conclusion&lt;/h2&gt;
-&lt;p&gt;I assume challenging yourself is the most important condition for long-term survival, and I challenge myself and fail when nobody sees it. The most frequent case being: writing a few thoughts for a blog post and failing to write the post. There are two types of posts: concrete and abstract, just like this one. It&#39;s hard to get the relevant stories, it&#39;s hard to get the arguments pro and contra, it&#39;s kind of hard to figure out what I&#39;m thinking about all this, so I fail again and again.&lt;/p&gt;
-&lt;p&gt;And I think about kids, who fail at school again and again, and that&#39;s the only way to learn. My daughter told me they have discussions at school and that the first time they fail, including jumping to other subjects and failing to lead a civilized discussion overall. And the topic doesn&#39;t matter, even if it seems there&#39;s little room for discussion there. We think that school is an exercise and adult life is about accomplishing everything successfully the first time, but it doesn&#39;t work this way. I think it&#39;s all an exercise, but when you fail, you get better.&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Messing Around With Audio</title>
-    <link href="https://en.kovchinnikov.info/2026-10-audio.html" />
-    <updated>2026-10-16T17:50:00Z</updated>
-    <id>https://en.kovchinnikov.info/2026-10-audio.html</id>
-    <content type="html">&lt;h2 id=&quot;how-it-started&quot;&gt;How it started&lt;/h2&gt;
-&lt;p&gt;So I had the following audio setup:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;Alexa ----(Bluetooth)---+
-                        +--&amp;gt; Speakers
-Computer --(Bluetooth)--+
-   +&amp;lt;--(USB)-- Mic
-   +--(3.5mm jack)--&amp;gt; Headphones
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;And I had the following use cases:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Listening to music from Spotify&lt;/li&gt;
-&lt;li&gt;Watching movies (on the computer)&lt;/li&gt;
-&lt;li&gt;Video calls &amp;amp; podcasts&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;And I thought: the third part just works, and I&#39;m happy with that. But maybe I could improve the setup for music &amp;amp; movies, because wired connections, wired speakers, and decent acoustics could make a difference. By the way, if you didn&#39;t know it, Alexa can connect to and disconnect from the Bluetooth speaker using voice commands. And it acts as a Spotify device, so I can control it from my phone using the Spotify app, which makes it quite useful.&lt;/p&gt;
-&lt;h2 id=&quot;the-raspberry-pi-part&quot;&gt;The Raspberry Pi part&lt;/h2&gt;
-&lt;p&gt;There are some special devices for listening to Spotify. They receive a network connection (probably, Wi-Fi) and have an output for the speakers. But if you add the movie-watching scenario to this, not all speakers are capable of switching sources, so you can end up needing a special device for that, which is suboptimal, to say the least. I thought: what&#39;s the state of computer audio for Raspberry Pi (RaPi), as it could be a good fit? And that&#39;s what I&#39;ve found:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;You can have any RaPi you want, including the Zero 2 W, and use &lt;a href=&quot;https://raspotify.com/&quot;&gt;Raspotify&lt;/a&gt; to play music and control RaPi with your phone or computer.&lt;/li&gt;
-&lt;li&gt;If you want to play a movie and transmit audio to RaPi, you can do it with PulseAudio (a Linux audio system), but you&#39;ll get a delay over Wi-Fi. Adding Ethernet, which is required (but I haven&#39;t tested it, and there&#39;s still a chance you&#39;ll get a delay), adds complexity and requires a USB-to-Ethernet adapter, so you end up with a RaPi 3B+ and a HiFi HAT (a board for audio output).&lt;/li&gt;
-&lt;li&gt;A HiFi HAT can have a DAC (which stands for digital-to-analog converter), so you can connect it to the speakers via RCA (analog) cables, or you can have an optical output, but you&#39;ll need another DAC: either an external one or one integrated into the speakers.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;pre&gt;&lt;code&gt;Computer --(Ethernet)--&amp;gt; RaPi --(RCA)--&amp;gt; Speakers
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;or&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;Computer --(Ethernet)--&amp;gt; RaPi --(Optical)--&amp;gt; DAC --(RCA)--&amp;gt; Speakers
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Could you hear the difference between digital and analog cables? Probably not. Could you hear the difference between an external DAC and one integrated into decent speakers? Probably not. But both options are better than transmitting analog audio from the computer, because the computer&#39;s DAC can be worse and the computer can add noise to the analog signal.&lt;/p&gt;
-&lt;p&gt;RaPi is a side quest because it has a lot of use cases. Could I run an NFS server with a USB HDD? It would work, but for better performance, you&#39;d need a RaPi 4, ideally with an SSD HAT and an SSD for the operating system. So the budget here can grow rapidly, although you could repurpose RaPi for other projects in the future. Another thing to note is that the speakers need a power supply, and RaPi needs one too, but a DAC can work just fine with a USB-C connection to the computer for both audio and power.&lt;/p&gt;
-&lt;p&gt;How would RaPi switch between the audio sources (computer / Spotify)? It should work fine with PulseAudio, but by default it will mix the channels.&lt;/p&gt;
-&lt;p&gt;Does an external DAC have any advantages? Yes, kind of: it can make your headphones sound better if they&#39;re high-quality ones. It also has a volume knob. It can convert an analog signal from the mic with less distortion than a computer, but I have a mic with an ADC built in, so it&#39;s better to connect the mic directly to the PC via USB in this case.&lt;/p&gt;
-&lt;p&gt;Hybrid variants are also possible: leave RaPi Zero 2 W (Wi-Fi) alone with Spotify and connect it via RCA to the speakers. Then connect the computer to the speakers via optical cable, and switch the sources on the speakers. Then you can listen to music without turning on your computer, which probably saves some energy, but I think a laptop is quite efficient.&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;RaPi Zero 2 W --(RCA)--+
-                       +--&amp;gt; Speakers
-Computer ---(Optical)--+
-&lt;/code&gt;&lt;/pre&gt;
-&lt;h2 id=&quot;the-pc-part&quot;&gt;The PC part&lt;/h2&gt;
-&lt;p&gt;At this point, I thought: do I need a RaPi? It won&#39;t give me voice commands, it requires a power supply and a separate budget, and I can do the same with the PC, which I don&#39;t turn off; it just sleeps when not in use. And I can control Spotify on the PC remotely with my phone; it&#39;s just another Spotify device. The PC is the only sound source, so all I need is a USB-to-optical converter because the speakers do not have a USB port.&lt;/p&gt;
-&lt;h2 id=&quot;how-it-ended&quot;&gt;How it ended&lt;/h2&gt;
-&lt;p&gt;I haven&#39;t decided yet. From a minimalist standpoint, the speakers + PC setup looks favorable, and I don&#39;t have to deal with all this RaPi architecture. Switching between outputs on the PC also looks convenient. Good speakers take up some space, though, and I kind of like my cable-free, voice-controlled setup. But better speakers and a wired connection should make a difference for music.&lt;/p&gt;
-&lt;p&gt;As you probably noticed, I haven&#39;t considered soundbars because modern speakers have source switching and all the same input options, and stereo music sounds better. Soundbars occupy a niche for TVs, and they sound accordingly, especially with action movies. It still feels like some devices lack inputs, audio interfaces, or source switches, and you have to think too much about how to combine all this into a working system. It&#39;s kind of disappointing.&lt;/p&gt;
-</content>
-  </entry>
-  <entry>
-    <title>Working CV Is About Consistency</title>
-    <link href="https://en.kovchinnikov.info/2026-10-cv.html" />
-    <updated>2026-10-15T10:50:00Z</updated>
-    <id>https://en.kovchinnikov.info/2026-10-cv.html</id>
-    <content type="html">&lt;h2 id=&quot;intro&quot;&gt;Intro&lt;/h2&gt;
-&lt;p&gt;Looking for a job can be so challenging that it takes a mental toll on us, and we tend to avoid this irritating task of reviewing and editing the CV one more time. Even when we read the CV, it can be overwhelming to stick to the goals. And the CV has only one goal – to get you in the door, or, in other words, to get you to the first interview round, which is usually with HR. HR people don&#39;t know anything about your job, especially if you are well qualified in your field – so well that it&#39;s hard for anyone outside your field to understand what you are actually doing. So HR people tend to concentrate on the 10% of the CV they can understand and whether the overall picture is taking shape:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;What was your career path?&lt;/li&gt;
-&lt;li&gt;What did you achieve and what were you actually paid for?&lt;/li&gt;
-&lt;li&gt;What do you do well and want to do in your next job?&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;These are tough questions, as your career path can be non-linear, with movements back and forth, career breaks for many different reasons, and jobs you did well but are no longer willing to do. Well, I don&#39;t have the statistics on hand, but I think this is a common case, so the task here is to make it look linear, even if it isn&#39;t. Why linear? Well, human beings follow linear stories best, and your CV is your story. Your next job should look like a logical next chapter of this story. And storytelling is hard, make no mistake about that. Stories that only scratch the surface don&#39;t touch anyone, so this should be a story about how you found your passion and followed it despite all the obstacles. Mistakes along the way are actually advantages because they mean you risked something, gained experience, and are persistent enough to follow your path further. I would hire a person like that. Let&#39;s start from the inside.&lt;/p&gt;
-&lt;h2 id=&quot;finding-your-passion&quot;&gt;Finding your passion&lt;/h2&gt;
-&lt;p&gt;First, there are a lot of great books on the topic, and if the tip below doesn&#39;t do you any good, just go out there and find some information. The only thing I&#39;m sure about is that you shouldn&#39;t approach work without passion, because passion indicates that you have high expectations and are ready to invest your time and energy to get what you expect – so you&#39;re just waiting for the tasks. And my tip would probably work best for people with some work experience. For students and schoolkids, I&#39;d definitely recommend getting some experience; the best time is probably a year after finishing school. But let&#39;s get back on track.&lt;/p&gt;
-&lt;p&gt;So, here&#39;s the story. It was an interview at a mining company with an almost nonexistent project culture (in terms of business transformation) and some red flags regarding the internal atmosphere. But it was a functioning business anyway, and they somehow managed to get some stuff done on a large scale. And the manager asked me this question: Who are you? I was surprised by this direct question, and it made me reply without questioning myself: I&#39;m a consultant. I had worked as a consultant before and felt emotionally and professionally in the right place in that role. The point was that they didn&#39;t have consultants; they had managers who took full responsibility, so I obviously didn&#39;t fit. If your answer is &amp;quot;I don&#39;t know&amp;quot;, that&#39;s fine, as long as you&#39;re passionately looking for your place in life, the place where you bring value to society and are happy about it. In a case I saw recently, three different roles were mixed in one CV, and obviously, only one of them reflected that person&#39;s passion. Just ask yourself.&lt;/p&gt;
-&lt;h2 id=&quot;cutting-the-excess&quot;&gt;Cutting the excess&lt;/h2&gt;
-&lt;p&gt;I assume that a CV is a 100% functional document: it should get you in the door; that&#39;s its only function. It works or it&#39;s worthless, and people tend to forget about that. It&#39;s not a monument to your life, it&#39;s not about describing all the experiences you&#39;ve had, and it&#39;s not about showing the world what a multifaceted person you are. It doesn&#39;t need to look nice or smart, so if you&#39;re hesitating over whether it makes sense to edit your latest &amp;quot;holy&amp;quot; version, which you like so much, just ask yourself: Did it get you interviews? If it didn&#39;t, edit it now.&lt;/p&gt;
-&lt;p&gt;Obviously, you need to match your skill set and experience with the positions on the market, and I know exactly two approaches that work here. The first is resource-consuming, and you need some skills to do market research. So you analyze the open positions, probably the economic situation as well, to calculate your chances. Then you tailor your CV to target a particular segment and go for it. At this stage, you probably know the words used in job titles and descriptions, and that&#39;s a serious advantage. The second approach is hypothesis testing: you say, &amp;quot;This job probably exists, and I could do it.&amp;quot; It seems that the chances of guessing correctly are low, but I prefer this method because I get feedback quickly and collect valuable information. You probably won&#39;t succeed in the first iteration, but the information you get will allow you to tailor your CV faster.&lt;/p&gt;
-&lt;p&gt;And tailoring is the key word here. It means cutting everything that distracts attention from your target role. I compressed the first five years of my career, during which I worked at different companies and completed very challenging projects, into one sentence because otherwise I got only roles as a Microsoft Dynamics consultant, and I had decided to go into management consulting. It&#39;s hard to overcome the emotional attachment to those years of my career, but in that case, it was worth it, and I got what I wanted. Bonus tip: it allowed me to cut my CV to one page, and I got more interviews because HR people were kind of intrigued by this short version.&lt;/p&gt;
-&lt;h2 id=&quot;making-it-consistent&quot;&gt;Making it consistent&lt;/h2&gt;
-&lt;p&gt;A very special HR tip is that HR people are just normal people reading your CV, so they can&#39;t understand your highly specialized professional stuff, but they can understand inconsistencies that any human being can spot:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Jumping between manager, sales, and specialist roles&lt;/li&gt;
-&lt;li&gt;Mixing what you delivered (the business results) with the process that led to it&lt;/li&gt;
-&lt;li&gt;Having more than three bullet points for each role&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;You see, I could write about many more inconsistencies, but I chose the three most important ones because there&#39;s a magic trick behind the way people process information in series of three. An inconsistency can also reveal itself in how you write about different positions: if some of them are described in more detail, you&#39;re probably hiding something about the others. And if the style is different (the language, the rhythm, even the grammar), you simply haven&#39;t done your homework and haven&#39;t read the CV yourself to make it consistent. It&#39;s just about respecting the other party, the reader: they shouldn&#39;t have any difficulties reading your CV from beginning to end. Nothing should stick out or catch their attention if it shouldn&#39;t. Just pretend for a moment that you&#39;re the reader and read it one more time. Mark all the inconsistencies ruthlessly, then take one more iteration to correct them. For some psychological reason, a printed CV works better for this exercise because you don&#39;t switch to &amp;quot;editing&amp;quot; mode immediately.&lt;/p&gt;
-&lt;h2 id=&quot;making-it-work&quot;&gt;Making it work&lt;/h2&gt;
-&lt;p&gt;That wasn&#39;t easy, but that&#39;s not all there is to it. The hardest part is this: if it were your job to hire this person, would you do it? If the answer is no, you probably need some more iterations. But if you just send your CV &amp;quot;as is&amp;quot;, you close the doors (the opportunities) yourself, because you can send your CV only once. There is some reasoning behind people just spamming others with their CV: it&#39;s better than doing nothing, I&#39;ll be noticed at least – and so on. But &amp;quot;at least&amp;quot; is not enough. You either get the attention you need to be invited to an interview, or you don&#39;t. Many things can go wrong, starting with the CV format, the words you use, or the job market, but, all other things being equal, I&#39;d hire a person who acts reasonably in a stressful situation over a person who goes into full panic mode. I&#39;d actually prefer a reasonable person with a huge handicap in skills and experience. There was a reason to put &amp;quot;Don&#39;t Panic&amp;quot; on the cover of The Hitchhiker&#39;s Guide to the Galaxy, you know.&lt;/p&gt;
-&lt;h2 id=&quot;conclusions&quot;&gt;Conclusions&lt;/h2&gt;
-&lt;p&gt;If I were to write a history of the present time, I&#39;d describe it as a time of transition, and it&#39;s the hardest time to live in (probably not that hard compared to times without the Internet and toilet paper). We are stressed because we know something has changed, but we don&#39;t know how to adapt, or adapting is too painful: it seems that you need some black magic to satisfy LinkedIn algorithms and AI, which won&#39;t let your CV reach a human. And I just don&#39;t buy it: if a company can&#39;t choose a functioning AI, I don&#39;t want to work for that company, because they have probably made some other bad management decisions. The same goes for using strange LinkedIn features or hiring unprofessional HR people. How do I deal with this craziness? I deal only with reasonable people. My motto is: if the world goes crazy, it doesn&#39;t mean I have to. But communicating your strengths to sentient people is important and worth investing some effort in, from my perspective. I also assume that the percentage of craziness is constant; it&#39;s just more visible now.&lt;/p&gt;
 </content>
   </entry>
 </feed>
